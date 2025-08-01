@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luiz Fernando - Developer</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="shortcut icon" href="logo.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Code Background -->
+    <div class="code-background" id="codeBackground"></div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-content">
+            <div class="logo">&lt;/LuizDev&gt;</div>
+            <ul class="nav-links">
+                <li><a href="#home">home()</a></li>
+                <li><a href="#about">about()</a></li>
+                <li><a href="#projects">projects()</a></li>
+                <li><a href="#skills">skills()</a></li>
+                <li><a href="#contact">contact()</a></li>
+            </ul>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#home">home()</a>
+            <a href="#about">about()</a>
+            <a href="#projects">projects()</a>
+            <a href="#skills">skills()</a>
+            <a href="#contact">contact()</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="terminal-window">
+                <div class="terminal-header">
+                    <div class="terminal-dot dot-red"></div>
+                    <div class="terminal-dot dot-yellow"></div>
+                    <div class="terminal-dot dot-green"></div>
+                    <div class="terminal-title">developer.js</div>
+                </div>
+                <div class="terminal-body">
+                    <div><span class="code-comment">// Iniciando sistema...</span></div>
+                    <div><span class="code-keyword">const</span> <span class="code-function">developer</span> = {</div>
+                    <div>&nbsp;&nbsp;<span class="code-string">name</span>: <span class="code-string">"</span><span id="typing-name" class="typing-animation code-string"></span><span class="cursor"></span><span class="code-string">"</span>,</div>
+                    <div>&nbsp;&nbsp;<span class="code-string">role</span>: <span class="code-string">"Junior Developer"</span>,</div>
+                    <div>&nbsp;&nbsp;<span class="code-string">experience</span>: <span class="code-number">1</span>,</div>
+                    <div>&nbsp;&nbsp;<span class="code-string">passion</span>: <span class="code-string">"coding"</span>,</div>
+                    <div>&nbsp;&nbsp;<span class="code-function">skills</span>: [<span class="code-string">"JavaScript"</span>, <span class="code-string">"Python"</span>, <span class="code-string">"React"</span>]</div>
+                    <div>};</div>
+                </div>
+            </div>
+
+            <h1 class="hero-title">Luiz Fernando</h1>
+            <p class="hero-subtitle">Junior Developer</p>
+
+            <div class="hero-buttons">
+                <a href="#about" class="btn btn-primary">console.log("about")</a>
+                <a href="#projects" class="btn btn-secondary">git show projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2 class="section-title fade-in">About</h2>
+        <div class="about-grid">
+            <div class="about-image fade-in">
+                <div class="code-editor">
+                    <div class="editor-header">
+                        <div class="terminal-dot dot-red"></div>
+                        <div class="terminal-dot dot-yellow"></div>
+                        <div class="terminal-dot dot-green"></div>
+                        <div class="editor-tab">profile.py</div>
+                    </div>
+                    <div class="editor-body">
+                        <div><span class="code-keyword">class</span> <span class="code-function">Developer</span>:</div>
+                        <div>&nbsp;&nbsp;<span class="code-keyword">def</span> <span class="code-function">__init__</span>(self):</div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;self.name = <span class="code-string">"Luiz Fernando"</span></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;self.age = <span class="code-number">17</span></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;self.location = <span class="code-string">"Brasil"</span></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;self.languages = [</div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-string">"Portuguese"</span>,</div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-string">"English Basic"</span></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;]</div>
+                        <div><br></div>
+                        <div>&nbsp;&nbsp;<span class="code-keyword">def</span> <span class="code-function">get_passion</span>(self):</div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">return</span> <span class="code-string">"Just passionate about coding!"</span></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="about-text fade-in">
+                <h3>Just passionate about coding.</h3>
+                <p>Sou um desenvolvedor apaixonado por tecnologia, atualmente estudando Técnico em Desenvolvimento de Sistemas. Sempre em busca de novos desafios e oportunidades para crescer na área de desenvolvimento de software.</p>
+                
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number">1+</div>
+                        <div class="stat-label">Anos de Experiência</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">Basic</div>
+                        <div class="stat-label">Nível de Inglês</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">∞</div>
+                        <div class="stat-label">Vontade de Aprender</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <h2 class="section-title fade-in">Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card fade-in">
+                <div class="project-header">
+                    <i class="fas fa-globe project-icon"></i>
+                    <div class="project-links">
+                        <a href="https://lzwasted.shop/" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+                        <a href="https://github.com/Luizddev/link-profile" target="_blank"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="project-body">
+                    <h4 class="project-title">Link de perfil</h4>
+                    <p class="project-description">Site pessoal desenvolvido de forma didatica com HTML, CSS e JavaScript. Utilizando a API Lanyand para buscar informações do perfil do Discord.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">HTML5</span>
+                        <span class="tech-tag">CSS3</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">API REST</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card fade-in">
+                <div class="project-header">
+                    <i class="fas fa-code project-icon"></i>
+                    <div class="project-links">
+                        <a href="https://dashboard-f6ek.onrender.com/" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+                        <a href="https://github.com/Luizddev/dashboard-chamadosTI" target="_blank"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="project-body">
+                    <h4 class="project-title">Dashboard de chamados</h4>
+                    <p class="project-description">Sistema desenvolvido para apresentação de trabalho final do curso de Técnico em Desenvolvimento de Sistemas.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">HTML5</span>
+                        <span class="tech-tag">CSS3</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">API REST</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <h2 class="section-title fade-in">Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-category fade-in">
+                <h4 class="skill-title">
+                    <i class="fas fa-laptop-code"></i>
+                    Frontend
+                </h4>
+                <div class="skill-list">
+                    <div class="skill-item">
+                        <span class="skill-name">HTML5 & CSS3</span>
+                        <span class="skill-level">90%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">React</span>
+                        <span class="skill-level">20%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Responsive Design</span>
+                        <span class="skill-level">75%</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-category fade-in">
+                <h4 class="skill-title">
+                    <i class="fas fa-server"></i>
+                    Backend
+                </h4>
+                <div class="skill-list">
+                    <div class="skill-item">
+                        <span class="skill-name">Node.js</span>
+                        <span class="skill-level">55%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Python</span>
+                        <span class="skill-level">40%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Database</span>
+                        <span class="skill-level">45%</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-category fade-in">
+                <h4 class="skill-title">
+                    <i class="fas fa-tools"></i>
+                    Tools & Others
+                </h4>
+                <div class="skill-list">
+                    <div class="skill-item">
+                        <span class="skill-name">Git & GitHub</span>
+                        <span class="skill-level">90%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">VS Code</span>
+                        <span class="skill-level">75%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Networking</span>
+                        <span class="skill-level">55%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <h2 class="section-title fade-in">Contact</h2>
+        <div class="contact-content fade-in">
+            <p style="color: var(--text-secondary); font-size: 1.2rem; margin-bottom: 2rem;">
+                Vamos trabalhar juntos? Entre em contato comigo!
+            </p>
+            
+            <div class="contact-info">
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h4>Email</h4>
+                        <a href="mailto:luizfcontato11@gmail.com">luizfcontato11@gmail.com</a>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fab fa-linkedin"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h4>LinkedIn</h4>
+                        <a href="https://linkedin.com/in/luizfernandoa" target="_blank">linkedin.com/in/luizfernandoa</a>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fab fa-github"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h4>GitHub</h4>
+                        <a href="https://github.com/luizddev" target="_blank">github.com/luizddev</a>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h4>Localização</h4>
+                        <p>Brasil</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="social-links">
+            <a href="https://github.com/luizddev" class="social-link" target="_blank">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="https://linkedin.com/in/luizfernandoa" class="social-link" target="_blank">
+                <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="mailto:luizfcontato11@gmail.com" class="social-link">
+                <i class="fas fa-envelope"></i>
+            </a>
+            <a href="https://instagram.com/luizddev" class="social-link" target="_blank">
+                <i class="fab fa-instagram"></i>
+            </a>
+        </div>
+        
+        <p style="color: var(--text-secondary); margin-top: 2rem;">
+            &copy; 2025 Luiz Fernando. Feito com <span style="color: var(--accent);">❤</span> e muito <span style="color: var(--accent);">☕</span>
+        </p>
+        
+        <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 1rem;">
+            <span class="code-keyword">while</span>(<span class="code-string">alive</span>) { <span class="code-function">keepCoding</span>(); }
+        </p>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="index.js"></script>
+</body>
+</html>
